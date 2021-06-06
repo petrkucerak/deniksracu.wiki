@@ -27,7 +27,7 @@ Cílem této stránky je informovat o projektu, seznámit návštěvníky s myš
 
 #### Aplikace
 
-Mapa zobrazující polohu uživatele a záchody přidané na mapu.
+Mapa zobrazující polohu uživatele a záchody přidané na mapu. K vykreslování je využito frameworku Svelte a pro vykreslování map open-source balíčku Leaflet.
 
 #### Formulář
 
