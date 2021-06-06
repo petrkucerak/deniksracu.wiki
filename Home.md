@@ -23,7 +23,7 @@ Cílem aplikace je vytvořit mapu s databází záchodů a jejich hodnocením. U
 
 #### Úvodní stránka
 
-Cílem této stránky je informovat o projektu, seznámit návštěvníky s myšlenkou a konceptem celého projektu.
+Cílem této stránky je informovat o projektu, seznámit návštěvníky s myšlenkou a konceptem celého projektu. Statická stránka.
 
 #### Aplikace
 
@@ -31,7 +31,7 @@ Mapa zobrazující polohu uživatele a záchody přidané na mapu. K vykreslová
 
 #### Formulář
 
-Jednoduchý form na generování jsonu s infromacemi o místu.
+Jednoduchý form na generování jsonu s infromacemi o místu. Statická stránka s kódem umějícím generovat json formát.
 
 ### Přidání nového záchodu
 
