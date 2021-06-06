@@ -19,14 +19,23 @@ Cílem aplikace je vytvořit mapu s databází záchodů a jejich hodnocením. U
 
 ## Popis funkcionality
 
-### Úvodní stránka
+### Typy stránek
+
+#### Úvodní stránka
 
 Cílem této stránky je informovat o projektu, seznámit návštěvníky s myšlenkou a konceptem celého projektu.
 
-### Aplikace
+#### Aplikace
 
 Mapa zobrazující polohu uživatele a záchody přidané na mapu.
 
-### Formulář
+#### Formulář
 
 Jednoduchý form na generování jsonu s infromacemi o místu.
+
+### Přidání nového záchodu
+
+Aby celá aplikace mohla běžet bez serveru, probíhá veškeré vykreslování na straně uživatele. Data jsou do mapy importována ze souboru obsahující data ve JSON formátu.
+
+V tuto chvíli je si třeba si vygenerovat data pomocí formuláře a následně je nahrát do repozitáře manuálně. V budoucnu je plán tento proces zautomatizovat pomocí GitHub Acctions.
+
