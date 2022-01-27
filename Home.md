@@ -1,4 +1,7 @@
 # O projektu
+
+_Tato wiki patří k verzi 1.0.0: https://github.com/petrkucerak/deniksracu/releases/tag/1.1.0_
+
 ## Motivace
 
 *Představte si, že jste v Praze na procházce, ale najednou vás přepadne potřeba si zajít na velkou. Co uděláte? Není nic jednoduššího než vytáhnout mobilní telefon, přejít na stránku [deniksracu.online](http://deniksracu.online) a podívat se, jaká nejkvalitnější a nejbližší toaleta může vyřešit váš problém.*
